@@ -1,0 +1,27 @@
+# build output
+obj/
+tracker/tracker
+client/client
+tests/unit_tests
+# local demo and test data
+run/
+demo_files/
+__pycache__/
+*.part
+# OS / tooling
+.DS_Store
+.sync.tgz
+docs/REQUIREMENTS.md
+*.dSYM/
+# local-only test and demo tools
+tests/test_chaos.py
+tests/test_big.py
+tests/test_leaks.py
+tests/test_tracker.py
+tests/ask_tracker.py
+tests/make_demo_files.py
+tests/MANUAL_TESTS.md
+tests/run_all.sh
+# diagram sources (kept locally)
+docs/diagrams/*.mmd
+docs/diagrams/mermaid-config.json
